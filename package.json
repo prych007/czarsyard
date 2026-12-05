@@ -1,20 +1,14 @@
 {
   "name": "czarsyard",
   "version": "1.0.0",
-  "description": "",
-  "homepage": "https://github.com/prych007/czarsyard#readme",
-  "bugs": {
-    "url": "https://github.com/prych007/czarsyard/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/prych007/czarsyard.git"
-  },
-  "license": "ISC",
-  "author": "prych007",
-  "type": "commonjs",
-  "main": "index.html",
+  "private": true,
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.4.1"
   }
 }
